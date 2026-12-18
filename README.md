@@ -18,7 +18,7 @@ A machine-learning prototype that classifies motorcycle cornering telemetry into
 
 - **Languages:** Python, C, Java
 - **Machine Learning & Data Analysis:** scikit-learn, NumPy, Pandas, Matplotlib, Seaborn
-- **Tools:** Git, GitHub, Jupyter Notebook, VS Code, Anaconda
+- **Tools:** GitHub, Jupyter Notebook, VS Code, Anaconda, Git
 
 ## Research & Current Work
 
